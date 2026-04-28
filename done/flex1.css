@@ -1,0 +1,21 @@
+.flex-container {
+  display: flex;
+  gap: 1rem;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  background-color: greenyellow;
+  height: 100vh;
+  justify-content: center;
+  align-items: flex-start;
+  align-content: flex-start;
+}
+.flex-item {
+  background-color: green;
+  padding: rem;
+  font-size: 2rem;
+}
+.flex-item-height {
+  background-color: gray;
+  padding: 2rem;
+  font-size: 2rem;
+}

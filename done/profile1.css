@@ -1,0 +1,68 @@
+body {
+  background-color: #f0f0f0;
+}
+
+.profile-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+}
+.profile-card {
+  background-color: white;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  min-width: 80px;
+  text-align: center;
+  width: 300px;
+}
+.profile-pic {
+  border-radius: 50%;
+  width: 300px;
+  height: 300px;
+  margin-bottom: 20px;
+  object-fit: cover;
+}
+h1 {
+  font-size: 1.5rem;
+}
+#intro {
+  font-size: 1rem;
+  color: #555;
+}
+ul#skills {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 30px; /*밑에 간격*/
+  justify-content: center;
+}
+ul#skills li {
+  background-color: #d3d3d3;
+  padding: 10px 20px;
+  color: black;
+  border-radius: 8px;
+  font-size: 16px;
+  font-size: 0.8rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  min-width: 80px; /*크기 동일해짐*/
+}
+ul#skills li:hover {
+  transform: scale(1.05);
+}
+button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+button:hover {
+  background-color: #0056b3;
+}
